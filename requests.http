@@ -1,0 +1,24 @@
+@baseUrl = http://localhost:3000
+
+### Створити подію
+POST {{baseUrl}}/api/events
+Content-Type: application/json
+
+{
+  "title": "Концерт XYZ",
+  "description": "Живий виступ",
+  "date": "2026-06-15T19:00:00Z",
+  "location": "Київ",
+  "total_tickets": 500,
+  "price": 750
+}
+
+### Забронювати 2 квитки
+POST {{baseUrl}}/api/bookings
+Content-Type: application/json
+
+{
+"event_id": 3,
+"user_id": "user_123",
+"quantity": 2
+}
